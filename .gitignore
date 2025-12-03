@@ -1,0 +1,10 @@
+# Python virtual environments
+venv/
+.env
+
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store
